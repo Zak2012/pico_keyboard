@@ -1,0 +1,41 @@
+1/ /28
+
+
+2/ \1
+3/arrowR-num1-num4-num5-num7-num/-ins-f12
+4/num0-num+-delete-f11-num3-num6-num9-arrowD
+5/end-home-num--nument-num.-arrowL-ArrowU
+6/.-o-f8-f7-9-l
+7/'-/-;-[-p-_-0
+8/,-k-i-8-f6-]-+
+9/h-j-7-6-m-u-y-n
+10/back-\-ent-f9-f10- -f5
+11/4-5-r-t-f-g-v-b
+12/e-d-c-3-f2-f3-f4
+13/w-s-x-2-f1-cap
+14/a-q-1-esc-z-`-tab
+15/numlock-prtscr-Lalt-Ralt
+16-Lshift-Rshift
+17/Rctrl-Lctrl
+18/pgup-pgdn-num*-win-num2-num8
+19/fn
+20/ \2
+21/ \3
+22/ \4
+23/ \5
+24/ \6
+25/ \7
+26/ \8
+27/ \10
+28/ \9
+
+1/+led
+2\ g-h-'-num0-arrowU-f6-f5-f4-esc-Lalt-num1
+3\ f8-f9-_-+-ins-del-num8-6-5-`-Lctrl-home
+4\ [-]-back-num/-num+-num.-f1-f2-   f3-y-t-f7-tab-cap-Lshift
+5\ f10-f11-f12-prtscr-7-8-4-3-2-1-win-9-0-end/
+6\ i-u-r-e-w-q-o-p-numlock-num4-num3-pgup
+7\ j-k-l-;-\-num7-num9-nument-pgdn-f-d-s-a-fn
+8\ c-x-z-m-,-.-Rctrl-Rshift-ent-num--num*-num5-num6-v
+9\ -led
+10\ b- -n-Ralt-/-arrowL-arrowD-arrowR-num2

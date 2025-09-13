@@ -1,0 +1,23 @@
+.pio_version 0
+
+.program key
+
+
+    irq 0
+    nop [31]
+    nop [31]
+.wrap_target
+    irq wait 0
+    set X 15
+scan:
+    mov OSR !X
+    set pins 0
+    out pins 4 [31]
+    in pins 8
+    set pins 1
+    push iffull noblock
+    jmp X-- scan
+    nop [31]
+.wrap
+
+

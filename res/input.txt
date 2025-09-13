@@ -1,0 +1,21 @@
+
++------+--------+--------+--------+---------+--------+--------+--------+--------+
+|      |  0x_7  |  0x_6  |  0x_5  |  0x_4   |  0x_3  |  0x_2  |  0x_1  |  0x_0  |
++------+--------+--------+--------+---------+--------+--------+--------+--------+
+| 0x0_ | XXX    | .      | l      | o       | 9      | f7     | f8     | XXX    |
+| 0x1_ | arrowL | num-   | nument | XXX     | end    | num.   | home   | Uarrow |
+| 0x2_ | arrowD | num6   | num9   | num3    | f11    | num+   | delete | num0   |
+| 0x3_ | arrowR | num5   | num7   | num4    | f12    | num/   | insert | num1   |
+| 0x4_ | space  | ent    | \      | XXX     | f10    | back   | f9     | f5     |
+| 0x5_ | n      | m      | j      | u       | 7      | y      | 6      | h      |
+| 0x6_ | XXX    | ,      | k      | i       | 8      | ]      | +      | f6     |
+| 0x7_ | /      | XXX    | ;      | p       | 0      | [      | _      | '      |
+| 0x8_ | Ralt   | XXX    | fn     | numlock | prtsct | XXX    | XXX    | Lalt   |
+| 0x9_ | XXX    | Rshift | XXX    | XXX     | XXX    | Lshift | XXX    | XXX    |
+| 0xA_ | XXX    | Rctrl  | XXX    | XXX     | XXX    | XXX    | Lctrl  | XXX    |
+| 0xB_ | num2   | num*   | pgdn   | pgup    | win    | XXX    | num8   | XXX    |
+| 0xC_ | b      | v      | f      | r       | 4      | t      | 5      | g      |
+| 0xD_ | XXX    | c      | d      | e       | 3      | f3     | f2     | f4     |
+| 0xE_ | XXX    | x      | s      | w       | 2      | cap    | f1     | XXX    |
+| 0xF_ | XXX    | z      | a      | q       | 1      | tab    | `      | esc    |
++------+--------+--------+--------+---------+--------+--------+--------+--------+
